@@ -58,3 +58,6 @@ select*from students where marks between 70 and 90;
 
 -- Q8.Wo students dikhao jo Delhi ya Indore se hain (IN).
 select*from students where city in ('Delhi','Indore')
+
+-- Jinke naam A se shuru hote hain (LIKE 'A%').
+select*from students where name like'A%';
