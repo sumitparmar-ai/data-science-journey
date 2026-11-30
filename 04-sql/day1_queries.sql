@@ -55,3 +55,6 @@ select * from students where age>=20;
 
 -- Q7.Jinke marks 70 aur 90 ke beech hain unhe dikhao (BETWEEN).
 select*from students where marks between 70 and 90;
+
+-- Q8.Wo students dikhao jo Delhi ya Indore se hain (IN).
+select*from students where city in ('Delhi','Indore')
