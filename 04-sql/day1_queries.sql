@@ -35,4 +35,6 @@ select * from students;
 -- Q1.Saare students ki poori table dikhao.
 select*from students;
 
+-- Q2.Sirf name aur city dikhao.
+select name,city from student;
 
