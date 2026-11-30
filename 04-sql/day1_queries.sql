@@ -49,3 +49,6 @@ select*from students order by marks DESC;
 
 -- Top 3 marks wale students dikhao (ORDER BY + LIMIT).
 select*from students order by marks DESC limit 3;
+
+-- Q6.20 saal ya usse zyada age wale students dikhao.
+select * from students where age>=20;
