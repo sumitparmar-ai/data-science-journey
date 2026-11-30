@@ -1,5 +1,9 @@
 import numpy as np
 
+# Sab ones ka 2x4 array banao.
+# 10 se 50 tak ka array banao, step 5 ka (arange).
+# 0 aur 1 ke beech 5 equally spaced numbers banao (linspace).
+
 # Q1.0 se 9 tak ka 1D array banao.
 arr = np.arange(10)
 print(arr)
@@ -7,3 +11,8 @@ print(arr)
 # Q2.Sab zeros ka 3x3 array banao.
 arr = np.zeros((3,3))
 print(arr)
+
+# Q3.10 se 50 tak ka array banao, step 5 ka (arange).
+arr = np.arange(10,51,5)
+print(arr)
+
