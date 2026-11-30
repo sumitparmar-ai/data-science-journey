@@ -46,3 +46,6 @@ select name from students where city = 'Bhopal'
 
 -- Q.4 Marks ke hisaab se students ko bade se chhote order mein dikhao.
 select*from students order by marks DESC;
+
+-- Top 3 marks wale students dikhao (ORDER BY + LIMIT).
+select*from students order by marks DESC limit 3;
