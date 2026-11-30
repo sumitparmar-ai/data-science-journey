@@ -40,3 +40,6 @@ select name,city from student;
 
 -- Q3.Jinke marks 80 se zyada hain, unke naam dikhao.
 select name from students where marks>80;
+
+-- Sirf Bhopal ke students dikhao.
+select name from students where city = 'Bhopal'
