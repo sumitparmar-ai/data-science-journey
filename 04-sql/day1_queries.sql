@@ -18,3 +18,21 @@ INSERT INTO students VALUES
 (6, 'Sneha', 'Delhi',   95, 19),
 (7, 'Vikas', 'Bhopal',  78, 21),
 (8, 'Pooja', 'Mumbai',  82, 20);
+
+-- Saare students ki poori table dikhao.--
+select * from students; 
+-- Saare students ki poori table dikhao.
+-- Sirf name aur city dikhao.
+-- Jinke marks 80 se zyada hain, unke naam dikhao.
+-- Sirf Bhopal ke students dikhao.
+-- Marks ke hisaab se students ko bade se chhote order mein dikhao.
+-- Top 3 marks wale students dikhao (ORDER BY + LIMIT).
+-- 20 saal ya usse zyada age wale students dikhao.
+-- Jinke marks 70 aur 90 ke beech hain unhe dikhao (BETWEEN).
+-- Wo students dikhao jo Delhi ya Indore se hain (IN).
+-- Jinke naam A se shuru hote hain (LIKE 'A%').
+
+-- Q1.Saare students ki poori table dikhao.
+select*from students;
+
+
