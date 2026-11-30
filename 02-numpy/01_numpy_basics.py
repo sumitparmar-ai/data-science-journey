@@ -16,3 +16,6 @@ print(arr)
 arr = np.arange(10,51,5)
 print(arr)
 
+# Q4.0 aur 1 ke beech 5 equally spaced numbers banao (linspace).
+arr = np.linspace(0,1,5)
+print(arr)
