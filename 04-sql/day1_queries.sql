@@ -52,3 +52,6 @@ select*from students order by marks DESC limit 3;
 
 -- Q6.20 saal ya usse zyada age wale students dikhao.
 select * from students where age>=20;
+
+-- Q7.Jinke marks 70 aur 90 ke beech hain unhe dikhao (BETWEEN).
+select*from students where marks between 70 and 90;
