@@ -43,3 +43,6 @@ select name from students where marks>80;
 
 -- Sirf Bhopal ke students dikhao.
 select name from students where city = 'Bhopal'
+
+-- Q.4 Marks ke hisaab se students ko bade se chhote order mein dikhao.
+select*from students order by marks DESC;
