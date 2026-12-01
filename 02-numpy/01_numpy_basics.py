@@ -41,3 +41,9 @@ print("Data type:", arr.dtype)
 # Q7. Array mein 3 jodna bina loop ke
 arr = arr + 3
 print(arr)
+
+# Q8. sum, mean, max, min
+print("Sum:", np.sum(arr))
+print("Mean:", np.mean(arr))
+print("Max:", np.max(arr))
+print("Min:", np.min(arr))
