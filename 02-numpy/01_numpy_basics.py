@@ -47,3 +47,10 @@ print("Sum:", np.sum(arr))
 print("Mean:", np.mean(arr))
 print("Max:", np.max(arr))
 print("Min:", np.min(arr))
+
+# Q9. 3x3 matrix ka diagonal, ek row, ek column
+arr = np.arange(9).reshape(3,3)
+print(arr)
+print(arr[0])
+print(arr[:,1])
+print(arr[:,0])
