@@ -3,6 +3,15 @@ import numpy as np
 # Sab ones ka 2x4 array banao.
 # 10 se 50 tak ka array banao, step 5 ka (arange).
 # 0 aur 1 ke beech 5 equally spaced numbers banao (linspace).
+# [ ] 3x3 zeros
+# [ ] 2x4 ones
+# [ ] 10 se 50, step 5 (aapne ye pooch liya, code chalake commit karna baaki)
+# [ ] linspace wala array
+# [ ] reshape (1D se 3x4)
+# [ ] shape, ndim, dtype print karna
+# [ ] Array mein 3 jodna bina loop ke
+# [ ] sum, mean, max, min
+# [ ] 3x3 matrix ka diagonal, ek row, ek column
 
 # Q1.0 se 9 tak ka 1D array banao.
 arr = np.arange(10)
@@ -18,4 +27,8 @@ print(arr)
 
 # Q4.0 aur 1 ke beech 5 equally spaced numbers banao (linspace).
 arr = np.linspace(0,1,5)
+print(arr)
+
+# Q5. reshape (1D se 3x4)
+arr = np.arange(12).reshape(3,4)
 print(arr)
