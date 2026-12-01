@@ -32,3 +32,8 @@ print(arr)
 # Q5. reshape (1D se 3x4)
 arr = np.arange(12).reshape(3,4)
 print(arr)
+
+# Q6. shape, ndim, dtype print karna
+print("Shape:", arr.shape)
+print("Number of dimensions:", arr.ndim)
+print("Data type:", arr.dtype)
