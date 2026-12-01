@@ -37,3 +37,7 @@ print(arr)
 print("Shape:", arr.shape)
 print("Number of dimensions:", arr.ndim)
 print("Data type:", arr.dtype)
+
+# Q7. Array mein 3 jodna bina loop ke
+arr = arr + 3
+print(arr)
