@@ -114,3 +114,5 @@ print(np.sqrt(a)) # Square root
 print(np.exp(a)) # Exponential
 print(np.log(a)) # Natural logarithm
 print(np.sin(a)) # Sine
+print(np.cos(a)) # Cosine
+print(np.tan(a)) # Tangent
