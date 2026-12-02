@@ -54,3 +54,6 @@ print(arr)
 print(arr[0])
 print(arr[:,1])
 print(arr[:,0])
+
+# Reshaping array
+arr = np.random.randint(0, 10, size=(3,6))
