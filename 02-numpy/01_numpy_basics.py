@@ -57,3 +57,9 @@ print(arr[:,0])
 
 # Reshaping array
 arr = np.random.randint(0, 10, size=(3,6))
+print(arr)
+
+arr = arr.reshape(6,3)
+print(arr)
+
+
