@@ -73,3 +73,14 @@ arr = np.arange(10)
 print(arr)
 arr = arr*2
 print(arr)
+
+# Broadcasting
+arr1 = np.array([10,20,30])
+arr2 = np.array([2,2,2])
+arr1 * arr2
+print(arr1 * arr2)
+
+grid = np.ones((3, 4))
+print(grid)
+row = np.array([1, 2, 3, 4])
+print(grid + row)  # row is applied to every row of grid
