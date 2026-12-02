@@ -67,3 +67,9 @@ arr = np.random.randint(0, 10, size=(2,3,4))
 print(arr)
 arr = arr.swapaxes(0,2)
 print(arr)
+
+# Vectorization
+arr = np.arange(10)
+print(arr)
+arr = arr*2
+print(arr)
