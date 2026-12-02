@@ -101,3 +101,4 @@ print(np.percentile(arr, 100)) # Percentile gives the value on the basis of perc
 print(np.unique(arr)) # Unique values in the array
 print(np.sort(arr)) # Sort the array
 print(np.count_nonzero(arr)) # Count of non-zero elements
+print(arr.mean(axis=1)) # Mean along axis 1 
