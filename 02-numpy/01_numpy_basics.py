@@ -87,6 +87,6 @@ print(grid + row)  # row is applied to every row of grid
 
 # Aggregation functions
 arr = np.array([[1, 2, 3], [4, 5, 6]])
-print(arr.mean())
-print(np.median(arr))
-
+print(arr.mean()) # Mean
+print(np.median(arr)) # Median
+print(arr.std()) # Standard Deviation
