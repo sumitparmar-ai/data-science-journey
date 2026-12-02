@@ -110,3 +110,4 @@ print(np.add(a,b)) # Addition
 print(np.subtract(a,b)) # Subtraction
 print(np.multiply(a,b)) # Multiplication
 print(np.divide(a,b)) # Division
+print(np.sqrt(a)) # Square root
