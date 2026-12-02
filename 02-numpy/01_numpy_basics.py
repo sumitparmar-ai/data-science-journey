@@ -97,4 +97,4 @@ print(arr.max()) # Maximum
 print(arr.argmin()) # Index of Minimum
 print(arr.argmax()) # Index of Maximum
 print(np.quantile(arr, 0.5)) # Quantile gives the value on the basis of decimal values
-
+print(np.percentile(arr, 100)) # Percentile gives the value on the basis of percentage values
