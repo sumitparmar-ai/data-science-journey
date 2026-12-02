@@ -95,3 +95,4 @@ print(arr.sum()) # Sum
 print(arr.min()) # Minimum
 print(arr.max()) # Maximum
 print(arr.argmin()) # Index of Minimum
+print(arr.argmax()) # Index of Maximum
