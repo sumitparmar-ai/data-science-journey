@@ -93,3 +93,4 @@ print(arr.std()) # Standard Deviation
 print(arr.var()) # Variance
 print(arr.sum()) # Sum
 print(arr.min()) # Minimum
+print(arr.max()) # Maximum
