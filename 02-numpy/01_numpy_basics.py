@@ -116,3 +116,81 @@ print(np.log(a)) # Natural logarithm
 print(np.sin(a)) # Sine
 print(np.cos(a)) # Cosine
 print(np.tan(a)) # Tangent
+print(np.abs(a)) # Absolute value
+
+# Capstone Project
+
+import numpy as np
+
+np.random.seed(42)
+student_ids = np.arange(1, 201)
+attendance = np.clip(np.random.normal(85, 10, 200), 50, 100).round(1)
+study_hours = np.clip(np.random.normal(4, 2, 200), 0, 10).round(1)
+assignments_completed = np.random.randint(0, 11, 200)
+noise = np.random.normal(0, 8, 200)
+
+marks = np.clip(
+    40 + attendance * 0.3 + study_hours * 4 + assignments_completed * 1.5 + noise,
+    0, 100
+).round(1)
+
+# Find the highest marks in the dataset.
+highest_marks = np.max(marks)
+print("Highest marks:", highest_marks)
+
+# Q1. Find the lowest marks in the dataset.
+lowest_marks = np.min(marks)
+print("Lowest marks:", lowest_marks)
+
+
+# Q2. Calculate the average marks.
+average_marks = np.mean(marks)
+print("Average marks:", average_marks)
+
+# Q3. Calculate the median marks.
+median_marks = np.median(marks)
+print("Median marks:", median_marks)
+
+# Q4. Calculate the standard deviation of marks.
+std_deviation = np.std(marks)
+print("Standard deviation:", std_deviation)
+
+# Q5. Calculate the variance of marks.
+variance = np.var(marks)
+print("Variance:", variance)
+
+# Q6. Find all students scoring above 90.
+high_scorers = student_ids[marks > 90]
+print("Students scoring above 90:", high_scorers)
+
+# Q7. Find all students scoring below 40.
+low_scorers = student_ids[marks < 40]
+print("Students scoring below 40:", low_scorers)
+
+# Q8. Find all students with attendance above 90%.
+high_attendance = student_ids[attendance > 90]
+print("Students with attendance above 90%:", high_attendance)
+
+# Q9. Find all students studying more than 5 hours.
+long_study_hours = student_ids[study_hours > 5]
+print("Students studying more than 5 hours:", long_study_hours)
+
+# Q10. Find all students who completed more than 8 assignments.
+many_assignments = student_ids[assignments_completed > 8]
+print("Students who completed more than 8 assignments:", many_assignments)
+
+# Q11. Find all students with marks > 80 AND attendance > 90.
+high_performers = student_ids[(marks > 80) & (attendance > 90)]
+print("Students with high performance and attendance:", high_performers)
+
+# Q12. Find all students with marks < 40 AND attendance < 75.
+struggling_students = student_ids[(marks < 40) & (attendance < 75)]
+print("Struggling students:", struggling_students)
+
+# Q13. Find all students with high attendance but low marks — what does that group look like?
+high_attendance_low_marks = student_ids[(attendance > 90) & (marks < 40)]
+print("Students with high attendance but low marks:", high_attendance_low_marks)
+
+# Q14. Find all students with low study hours but high marks — how many are there?
+low_study_high_marks = student_ids[(study_hours < 5) & (marks > 80)]
+print("Students with low study hours but high marks:", low_study_high_marks)
