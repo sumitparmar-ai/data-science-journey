@@ -91,3 +91,4 @@ print(arr.mean()) # Mean
 print(np.median(arr)) # Median
 print(arr.std()) # Standard Deviation
 print(arr.var()) # Variance
+print(arr.sum()) # Sum
