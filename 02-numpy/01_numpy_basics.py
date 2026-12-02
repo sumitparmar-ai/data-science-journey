@@ -106,3 +106,4 @@ print(arr.mean(axis=1)) # Mean along axis 1
 # Universal functions
 a = np.array([1,2,3,4])
 b = np.array([5,6,7,8])
+print(np.add(a,b)) # Addition
