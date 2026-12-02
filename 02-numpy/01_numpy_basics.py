@@ -60,6 +60,10 @@ arr = np.random.randint(0, 10, size=(3,6))
 print(arr)
 
 arr = arr.reshape(6,3)
+print(arr) #for fixed shape only (3,6) to (6,3) is possible, but not (3,4) to (4,3) or (2,5) to (5,2)
+
+# Swapping axes
+arr = np.random.randint(0, 10, size=(2,3,4))
 print(arr)
-
-
+arr = arr.swapaxes(0,2)
+print(arr)
