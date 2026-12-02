@@ -84,3 +84,8 @@ grid = np.ones((3, 4))
 print(grid)
 row = np.array([1, 2, 3, 4])
 print(grid + row)  # row is applied to every row of grid
+
+# Aggregation functions
+arr = np.array([[1, 2, 3], [4, 5, 6]])
+print(arr.mean())
+print(np.median(arr))
