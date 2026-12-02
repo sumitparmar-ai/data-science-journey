@@ -113,3 +113,4 @@ print(np.divide(a,b)) # Division
 print(np.sqrt(a)) # Square root
 print(np.exp(a)) # Exponential
 print(np.log(a)) # Natural logarithm
+print(np.sin(a)) # Sine
