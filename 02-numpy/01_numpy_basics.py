@@ -102,3 +102,7 @@ print(np.unique(arr)) # Unique values in the array
 print(np.sort(arr)) # Sort the array
 print(np.count_nonzero(arr)) # Count of non-zero elements
 print(arr.mean(axis=1)) # Mean along axis 1 
+
+# Universal functions
+a = np.array([1,2,3,4])
+b = np.array([5,6,7,8])
