@@ -61,3 +61,4 @@ select*from students where city in ('Delhi','Indore')
 
 -- Jinke naam A se shuru hote hain (LIKE 'A%').
 select*from students where name like'A%';
+
