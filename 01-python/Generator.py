@@ -59,3 +59,13 @@ print(next(e))
 print(next(e))
 print(next(e))
 
+# Q6. Batch generator
+data = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+def batch_generator(data , batch_size):
+    for i in range(0, len(data), batch_size):
+        yield data[i:i+batch_size]
+        
+batch = batch_generator(data, 3)
+print(next(batch))
+print(next(batch))
+print(next(batch))
