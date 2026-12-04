@@ -43,3 +43,19 @@ print(next(sq))
 print(next(sq))
 print(next(sq))
 print(next(sq))
+
+# Q5. Even number generator
+def even_num(n):
+    for i in range (n):
+        if i % 2 == 0:
+            yield i
+
+e = even_num(10)
+# print((even_num(10)))
+# # print(next(even_num(10)))
+# # print(next(even_num(10)))
+print(next(e))
+print(next(e))
+print(next(e))
+print(next(e))
+
