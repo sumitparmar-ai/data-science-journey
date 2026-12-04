@@ -31,3 +31,15 @@ def string():
 s = string()
 print(next(s))
 print(next(s))
+
+# Q4. Square generator
+def square(n):
+    for i in range(n):
+        yield i*i
+
+sq = square(5)
+print(next(sq))
+print(next(sq))
+print(next(sq))
+print(next(sq))
+print(next(sq))
