@@ -20,3 +20,14 @@ print(next(m))
 print(next(m))
 print(next(m))
 print(next(m))
+
+# Q3. Return strings
+def string():
+    print("Hello")
+    yield 1
+    print("World")
+    yield 2
+
+s = string()
+print(next(s))
+print(next(s))
